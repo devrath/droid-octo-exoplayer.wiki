@@ -25,7 +25,7 @@ _**If the bitrate is higher than the user's bandwidth -----> _`Thus`_ -----> It 
 | <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_progressive_streaming.png"></p> | <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_adaptive_bitrate_streaming.png"></p> | <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_multi_bitrate_streaming.png"></p> |
 | This is one of the first streaming methods, Here the single file to be buffered is generated without thinking of end-user specifics. Due to this it leads to poor user experience and buffering | Explained below in detail, `ExoPlayer` uses this | `MBS` lies some where in between `PBS` and `ABS`, Here multiple video files are generated and the player pics one or resolved to a suitable one, But since its not adaptable to fluctuating video network, it still leads to buffering in many of the times | 
 
-## `Adaptive Bitrate Streaming (ABR)`
+## `Adaptive Bitrate Streaming (ABS)`
 * ABS is the solution for the challenge faced in delivering the bits to the end-users during the streaming.
 * It addresses the streaming issues faced by the end-users related to quality
 * It provides the users with an `optimum video quality` ---> Adjusting the video quality in real-time ---> Based on `bandwidth` and `video quality.`
@@ -43,11 +43,16 @@ _**If the bitrate is higher than the user's bandwidth -----> _`Thus`_ -----> It 
 * This is possible because before the playback starts the user player downloads the manifest file that provides the possible available bit rates, then the device chooses the suitable bit rate and starts the playback. Because of this, the success rate is significantly increased.
 
 
-## Popular resolutions 
+## `Popular resolutions` 
 <p align="center">
   <img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/popular_bit_rates.png">
 </p>
 
+## `Different technologies available for ABS`
+_**All the below three are based on `ABS`**_
+* **`MPEG-DASH`**: Dynamic adaptive streaming became an international standard in 2011.
+* **`HLS`**: This is HTTP based streaming system made by apple
+* **`SMOOTH`** This is Microsoft smooth streaming system made by Microsoft.
 
 
 
