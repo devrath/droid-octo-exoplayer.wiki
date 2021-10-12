@@ -29,3 +29,8 @@
 | It's like a black-box | It is customizable and extensible |
 | Media player is implemented in OS so less customization is available | Exo player implementation is done in the application so more customization is available |
 | If playing only audio media player is better since it consumes less batter | It can play audio but it consumes more battery |
+
+## `Android versions required for some of the use cases`
+<p align="left">
+  <img width=650 height=500 src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/version_support_for_feature.png">
+</p>
