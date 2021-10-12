@@ -18,6 +18,13 @@ _**One size does not fit for all**_ -----> _`Thus`_ ----->  _**It has to be adap
 ## `Challenge in bit rate consumption`
 _**If the bitrate is higher than the user's bandwidth -----> _`Thus`_ -----> It will create a bottleneck for the video and will result in buffering.**_
 
+### Different types of streaming
+
+| `Progressive Streaming` | `Adaptive Bitrate Streaming` | `Multi Bit Rate Streaming` |
+| ----------------------- | ---------------------------- | -------------------------- |
+| <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_progressive_streaming.png"></p> | <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_adaptive_bitrate_streaming.png"></p> | <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_multi_bitrate_streaming.png"></p> |
+| This is one of the first streaming methods, Here the single file to be buffered is generated without thinking of end-user specifics. Due to this it leads to poor user experience and buffering | Explained below in detail, `ExoPlayer` uses this | `MBS` lies some where in between `PBS` and `ABS`, Here multiple video files are generated and the player pics one or resolved to a suitable one, But since its not adaptable to fluctuating video network, it still leads to buffering in many of the times | 
+
 ## `Adaptive Bitrate Streaming (ABR)`
 * ABS is the solution for the challenge faced in delivering the bits to the end-users during the streaming.
 * It addresses the streaming issues faced by the end-users related to quality
@@ -42,10 +49,5 @@ _**If the bitrate is higher than the user's bandwidth -----> _`Thus`_ -----> It 
 </p>
 
 
-### Different types of streaming
 
-| `Progressive Streaming` | `Adaptive Bitrate Streaming` | `Multi Bit Rate Streaming` |
-| ----------------------- | ---------------------------- | -------------------------- |
-| <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_progressive_streaming.png"></p> | <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_adaptive_bitrate_streaming.png"></p> | <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_multi_bitrate_streaming.png"></p> |
-| This is one of the first streaming methods, Here the single file to be buffered is generated without thinking of end-user specifics. Due to this it leads to poor user experience and buffering |  | `MBS` lies some where in between `PBS` and `ABS`, Here multiple video files are generated and the player pics one or resolved to a suitable one, But since its not adaptable to fluctuating video network, it still leads to buffering in many of the times | 
 
