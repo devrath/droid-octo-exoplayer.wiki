@@ -1,0 +1,1 @@
+Adaptive streaming technologies enable the optimum streaming video viewing experience for a diverse range of devices over a broad set of connection speeds.
