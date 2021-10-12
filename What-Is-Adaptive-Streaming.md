@@ -7,7 +7,7 @@
 * End users use a variety of devices for streaming 
 * Then the network connectivity of the devices also varies over different types of connections.
 
-## `Summery from the challenge`
+## `Summary from the challenge`
 _**One size does not fit for all**_ -----> _`Thus`_ ----->  _**It has to be adaptive bitrate streaming**_
 
 ## `What is a Bit rate`
