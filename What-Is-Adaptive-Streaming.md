@@ -29,8 +29,23 @@ _**If the bitrate is higher than the user's bandwidth -----> _`Thus`_ -----> It 
   <img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_adaptive_bitrate_streaming.png">
 </p>
 
+* Streaming platform accepts the video signal.
+* `ABR` instead of creating a single bit rate for end-user consumption, The transcoding engine generates multiple bitrates at different resolutions.
+* With the `ABR` in action, the user's player can choose the most appropriate bit rate suitable for it based on `internet speed`, `bandwidth`, `screen size` to enable smooth streaming without buffering.
+* `ABR` is not just a one-time process but a continuous process and the bit rate changes according to the end-users variables that alter the bit rate.
+* This is possible because before the playback starts the user player downloads the manifest file that provides the possible available bit rates, then the device chooses the suitable bit rate and starts the playback. Because of this, the success rate is significantly increased.
 
 
+## Popular resolutions 
+<p align="center">
+  <img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/popular_bit_rates.png">
+</p>
 
 
+### Different types of streaming
+
+| `Progressive Streaming` | `Adaptive Bitrate Streaming` | `Multi Bit Rate Streaming` |
+| ----------------------- | ---------------------------- | -------------------------- |
+| <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_progressive_streaming.png"></p> | <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_adaptive_bitrate_streaming.png"></p> | <p><img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/img_multi_bitrate_streaming.png"></p> |
+| This is one of the first streaming methods, Here the single file to be buffered is generated without thinking of end-user specifics. Due to this it leads to poor user experience and buffering |  | `MBS` lies some where in between `PBS` and `ABS`, Here multiple video files are generated and the player pics one or resolved to a suitable one, But since its not adaptable to fluctuating video network, it still leads to buffering in many of the times | 
 
