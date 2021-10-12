@@ -14,6 +14,7 @@
 * Live streaming the video/audio.
 * Playing offline for video/audio.
 * Many other features ... 
+* It supports dynamic [adaptive streaming](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming) over HTTP(DASH).
 
 ## `Comparision of Media Player and Exo player`
 | `Media Player` | `Exo Player` |
