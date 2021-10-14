@@ -31,7 +31,7 @@
 * Exo player is open-source and it's constantly being upgraded and improved.
 * Exo player is not part of the Android framework.
 
-### Custom Player.
+### `Custom Player`.
 * Reinventing the wheel is not needed and this should be the last option to play the media player 
 * Because most of the scenarios are already covered in the above methods.
 
