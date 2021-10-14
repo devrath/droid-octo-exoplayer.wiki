@@ -65,7 +65,7 @@ _**All the below three are based on `ABS`**_
 * **`SMOOTH`** This is Microsoft smooth streaming system made by Microsoft.
 
 ## `Flow of switching the streams in ABS`
-<p align="center">
-  <img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/streaming_switching.jpeg">
+<p align="left">
+  <img width=400 height=400 src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/streaming_switching.jpeg">
 </p>
 
