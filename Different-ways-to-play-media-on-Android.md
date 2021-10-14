@@ -20,4 +20,18 @@
 * Also youtube provides its own embedded player so we can launch the player within the application. This is useful if you want to play videos within the application and more importantly from the youtube service.
 
 ### `Media Player.`
+* Android Framework provides media player API to play video and audio.
+* This framework supports many formats and commonly widely used ones.
+* Using this we can easily integrate video and audio into the app and it is simple for most common use cases.
+* The disadvantage is it does not provide customization.
+
+### `Exo Player.`
+* Exo player is an alternative to the media player.
+* It provides customization to a greater extent compared to media player since media player is a black box.
+* Exo player is open-source and it's constantly being upgraded and improved.
+* Exo player is not part of the Android framework.
+
+### Custom Player.
+* Reinventing the wheel is not needed and this should be the last option to play the media player 
+* Because most of the scenarios are already covered in the above methods.
 
