@@ -1,3 +1,17 @@
+| **`Contents`** |
+| -------------- |
+| [Streaming for the content every day.](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#streaming-for-the-content-every-day) |
+| [Challenge faced in streaming](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#challenge-faced-in-streaming) |
+| [Summary from the challenge](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#summary-from-the-challenge) |
+| [What is a Bit rate](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#what-is-a-bit-rate) |
+| [Challenge in bit rate consumption](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#challenge-in-bit-rate-consumption) |
+| [Different types of streaming](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#different-types-of-streaming) |
+| [Adaptive Bitrate Streaming (ABS)](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#adaptive-bitrate-streaming-abs) |
+| [How the adaptive bitrate streaming happen](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#how-the-adaptive-bitrate-streaming-happen) |
+| [Popular resolutions](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#popular-resolutions) |
+| [Different technologies available for ABS](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#different-technologies-available-for-abs) |
+
+
 ## `Streaming for the content every day.`
 * Video streaming becomes a conventional everyday activity for a large portion of the global population.
 * A poor streaming experience drives the user away in like 90 seconds, often users demand quality in streaming.
