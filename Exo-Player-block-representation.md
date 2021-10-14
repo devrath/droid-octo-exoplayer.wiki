@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/exo_player_block_diagram.png">
+</p>
+
+
 * **`Exo Player instance`**:
   * We have an instance of `Exo player`.
   * For the instance of the `Exo player` we need to inform what it needs to play. To tell what it needs to play we need a `media source`.
