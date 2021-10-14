@@ -3,8 +3,8 @@
 </p>
 
 ## `Different ways for playing media in android`
-* Implicit events.
-* YouTube Player API.
-* Media Player.
-* Exo Player.
-* Custom Player. 
+* _**`Implicit events.`**_
+* _**`YouTube Player API.`**_
+* _**`Media Player.`**_
+* _**`Exo Player.`**_
+* _**`Custom Player.`**_ 
