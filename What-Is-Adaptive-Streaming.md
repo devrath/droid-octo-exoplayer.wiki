@@ -4,7 +4,7 @@
 | [Challenge faced in streaming](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#challenge-faced-in-streaming) | [How the adaptive bitrate streaming happen](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#how-the-adaptive-bitrate-streaming-happen) |
 | [Summary from the challenge](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#summary-from-the-challenge) | [Popular resolutions](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#popular-resolutions) |
 | [What is a Bit rate](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#what-is-a-bit-rate) | [Different technologies available for ABS](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#different-technologies-available-for-abs) |
-| [Challenge in bit rate consumption](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#challenge-in-bit-rate-consumption) | |
+| [Challenge in bit rate consumption](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#challenge-in-bit-rate-consumption) | [Switching between multiple tracks]() |
 | [Different types of streaming](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming#different-types-of-streaming) | |
 
 
@@ -64,5 +64,8 @@ _**All the below three are based on `ABS`**_
 * **`HLS`**: This is HTTP based streaming system made by apple
 * **`SMOOTH`** This is Microsoft smooth streaming system made by Microsoft.
 
-
+## `Flow of switching the streams in ABS`
+<p align="center">
+  <img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/streaming_switching.jpeg">
+</p>
 
