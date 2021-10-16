@@ -16,3 +16,22 @@
   <img src="https://github.com/devrath/droid-octo-exoplayer/blob/main/assets/player_types.png">
 </p>
 
+### `Player View`
+* Here we have the default exo-player displayed. This is sufficient for most cases for just playing the video or audio
+```xml
+<com.google.android.exoplayer2.ui.PlayerView
+    android:id="@+id/exoplayerView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+```
+* But sometimes we, want to add the custom icon instead of an existing one in case of say for example `play`,`forward`,`etc..`
+* Simple way to achieve this is adding the param `app:controller_layout_id` and make sure you add `app:use_controller="true"` because if it set to false we need to handle all the actions ourself
+* We need to define the layout and use the same Id's as the default ones and then define our custom icons
+```xml
+<com.google.android.exoplayer2.ui.PlayerView
+    android:id="@+id/exoplayerView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:controller_layout_id="@layout/layout_exoplayer_control_views"
+    app:use_controller="true">
+```
