@@ -11,3 +11,4 @@
 | **`Features`** |
 | -------------- |
 | [`Playlist API`](https://github.com/devrath/droid-octo-exoplayer/wiki/Playlist-API) |
+| [`Handeling the player errors`](https://github.com/devrath/droid-octo-exoplayer/wiki/Handling-the-player-errors) |
