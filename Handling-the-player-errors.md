@@ -8,6 +8,5 @@ override fun onPlayerError(error: PlaybackException) {
         val errorName =  error.errorCodeName
         Timber.tag(tag).i(errorName);
         // Handle errors 
-    }
+}
 ```
- 
