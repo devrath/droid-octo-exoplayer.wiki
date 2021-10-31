@@ -1,4 +1,4 @@
-| **`Contents`** |
+| **`Concepts`** |
 | -------------- |
 | [`Different ways to play media on Android`](https://github.com/devrath/droid-octo-exoplayer/wiki/Different-ways-to-play-media-on-Android) |
 | [`About Exo-Player`](https://github.com/devrath/droid-octo-exoplayer/wiki/About-Exo-Player) |
@@ -6,3 +6,8 @@
 | [`Adaptive Streaming`](https://github.com/devrath/droid-octo-exoplayer/wiki/What-Is-Adaptive-Streaming) |
 | [`Defining custom controls for Exo-Player`](https://github.com/devrath/droid-octo-exoplayer/wiki/Defining-custom-controls-for-Exo-Player) |
 | [`Important References`](https://github.com/devrath/droid-octo-exoplayer/wiki/Important-references) |
+
+
+| **`Features`** |
+| -------------- |
+| [`Playlist API`](https://github.com/devrath/droid-octo-exoplayer/wiki/Playlist-API) |
