@@ -6,6 +6,7 @@
 * Using `ConcatenatingMediaSource`, it is possible to play the sequence of `MediaItem` where we can prepare each `media item` and chain one after another.
 * Earlier this support was not available but now the player has a built-in feature available for this in the latest version of exo-player.
 * We prepare the media source and send it to the exo-player, and the exo-player internally takes care of making the `media source` for each item in the list, and we explicitly do not need to worry about it.
+* `MediaItem` is added to the playlist, the player converts it internally into a playable `MediaSource`. By default, the library does this using a `DefaultMediaSourceFactory`.
 
 #### `Code snippet showing preparing media item list`
 ```kotlin
