@@ -26,3 +26,14 @@
    * If 2 audio tracks are available, the user may use the track based on preferences
    * Also scenario like if the English may prefer to change track if its a foreign language
 
+### `Some features introduced in the latest Exo player`
+* A `sample source` will expose all the tracks that are present in a media - Regardless of the device or the track renderers are able to play them.
+* Any flags represented in the media related to tracking selection will be represented in format objects describing the tracks.
+* When the available tracks have been determined, They will be passed along with the track renderers to the new track selector interface.
+* The track selector API helps in writing the user to select the track based on certain conditions like language based on user preference etc.
+* `DefaultTrackSelector` already built-in suitable for all the scenarios.
+* `CustomTrackSelector` is available for custom user-defined scenarios.
+* Addressing the limitations of `track-renderers`. Each track renderer will provide the functionality to play the track and adapt between multiple tracks of a given type.
+
+
+
